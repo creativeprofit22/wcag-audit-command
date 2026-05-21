@@ -429,3 +429,13 @@ Run with: `npx playwright test tests/wcag-audit.spec.ts`
 - WCAG criteria are technology-agnostic — apply to Electron / desktop UIs too. Adapt the Playwright setup accordingly.
 - Mark the 6 new WCAG 2.2 AA criteria clearly in tasks and test file (`// WCAG 2.2 NEW`).
 - Match the project's existing Playwright config and test conventions before generating the file.
+
+
+---
+
+## Licence
+
+Use it privately all you like. The moment you ship to a client, publish open source, or share it publicly, credit the original and link back to the repo.
+
+© 2026 creativeprofit22 — CC BY 4.0
+https://github.com/creativeprofit22/wcag-audit-command

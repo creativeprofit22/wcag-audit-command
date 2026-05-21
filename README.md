@@ -98,4 +98,17 @@ Treat it as a blueprint. Accessibility is too important to treat as a black box.
 
 ## Licence
 
-MIT — use it, adapt it, share it.
+**The plain English version:**
+
+Use it privately all you like — personal projects, learning, experimenting. No credit needed, no strings attached.
+
+The moment you ship something to a client, publish it open source, or share it publicly in any form, credit the original and link back to this repo. That's all.
+
+**The formal version:**
+
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You're free to use, adapt, and share this commercially. You must credit the original author and include a link back to:
+https://github.com/creativeprofit22/wcag-audit-command
+
+© 2026 creativeprofit22
